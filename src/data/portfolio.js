@@ -104,29 +104,6 @@ export const personalInfo = {
 
   projects: [
     {
-      id: "project-pixweave",
-      title: "PixWeave",
-      tagline: "All-in-One Image, PDF, OCR & ZIP Suite",
-      category: "Applications",
-      description:
-        "A fast, privacy-first browser application with 14 production tools for image resizing, AI background removal, PDF merging/editing/resizing, OCR, document scanning, and ZIP management — all running locally with zero server uploads.",
-      image: "./images/pixweave.svg",
-      status: "Live Project",
-      features: [
-        "Image Resizer with custom dimensions, presets & exact KB/MB target sizing",
-        "AI Background Remover with passport color studio, Erase/Restore brush & Crop",
-        "Complete PDF Suite: Image to PDF, Merge, Edit, Resize, PDF to Word, Word to PDF & PDF to JPG/PNG",
-        "Image to Text (OCR) supporting English, Hindi, Bengali & 13+ languages with TXT/DOCX/PDF export",
-        "Document Scanner with camera capture, 4-corner perspective warp & scan filters",
-        "Image Collage Maker with ready-made grids, drag-and-drop swapping & high-res export",
-        "Secure ZIP Creator & Extractor with nested folder browser & path-traversal protection",
-        "Direct Gmail SMTP contact form with built-in spam & disposable email checker"
-      ],
-      technologies: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "pdf-lib", "PDF.js", "Tesseract.js", "JSZip"],
-      githubUrl: "https://github.com/mirajmiah/PixWeave",
-      liveUrl: "https://pix-weave.vercel.app",
-    },
-    {
       id: "project-talksy",
       title: "Talksy",
       tagline: "Communication & Messaging Platform",
