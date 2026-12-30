@@ -126,6 +126,27 @@ export const personalInfo = {
       liveUrl: "https://chatkaro-7cv0.onrender.com",
     },
     {
+      id: "project-pixweave",
+      title: "PixWeave",
+      tagline: "14 Image, PDF, OCR & Archive Tools Suite",
+      category: "Full Stack",
+      description:
+        "A fast, private, browser-based suite of 14 image, PDF, OCR, and archive tools deployed on Vercel with serverless Gmail SMTP contact delivery.",
+      image: "./images/pixweave.jpg",
+      status: "Active Project",
+      features: [
+        "Image Resizer, Background Remover & Collage Maker",
+        "Image to PDF, PDF Resizer, Merge PDF, Edit PDF & PDF to JPG/PNG",
+        "PDF to Word & Word to PDF conversion",
+        "Image to Text (OCR) & Document Scanner",
+        "ZIP Creator & Extractor",
+        "Private client-side processing with serverless Gmail SMTP contact delivery"
+      ],
+      technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Canvas API", "pdf-lib", "pdfjs-dist", "tesseract.js", "@imgly/background-removal", "docx", "mammoth", "JSZip"],
+      githubUrl: "https://github.com/mirajmiah/PixWeave",
+      liveUrl: "https://pix-weave.vercel.app",
+    },
+    {
       id: "project-ecommerce",
       title: "E-Commerce Web Application",
       tagline: "Full-Stack Shopping Solution",

@@ -339,6 +339,22 @@ document.addEventListener('DOMContentLoaded', () => {
       github: 'https://github.com/mirajmiah/Talksy',
       demo: 'https://chatkaro-7cv0.onrender.com'
     },
+    pixweave: {
+      title: 'PixWeave',
+      tagline: '14 Image, PDF, OCR & Archive Tools Suite',
+      description: 'A fast, private, browser-based suite of 14 image, PDF, OCR, and archive tools deployed on Vercel with serverless Gmail SMTP contact delivery.',
+      features: [
+        'Image tools: Image Resizer, AI Background Remover, Collage Maker',
+        'PDF tools: Image to PDF, PDF Resizer, Merge PDF, Edit PDF, PDF to JPG/PNG',
+        'Document conversion: PDF to Word & Word to PDF right in the browser',
+        'OCR & scanning: Image to Text (OCR) and Document Scanner',
+        'Archive tools: ZIP Creator & Extractor powered by JSZip',
+        'Private client-side processing with serverless Gmail SMTP contact delivery'
+      ],
+      technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Canvas API', 'pdf-lib', 'pdfjs-dist', 'tesseract.js', '@imgly/background-removal', 'docx', 'mammoth', 'JSZip', 'Vercel'],
+      github: 'https://github.com/mirajmiah/PixWeave',
+      demo: 'https://pix-weave.vercel.app'
+    },
     ecommerce: {
       title: 'E-Commerce Web Application',
       tagline: 'Full-Stack Shopping Solution',
